@@ -1,4 +1,4 @@
-# Bot de emprestimo/renegociacao (MVP)
+# Bot de emprestimo/renegociacao
 
 Este MVP tem duas formas de uso:
 - Terminal: fluxo simples no console.
